@@ -8,6 +8,8 @@
 At a high level, the SDK is comprised of two parts: the core runtime, and the
 service clients, including their higher level abstractions.
 
+*TODO*
+
 # Building
 Since the SDK is a normal Maven project, the usual `mvn package` and `mvn
 install` commands are all you need to build the SDK.
