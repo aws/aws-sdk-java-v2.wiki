@@ -21,7 +21,7 @@ correct code generator JAR (i.e. the one including your changes). When in
 doubt, just use `mvn package`.
 
 ## Disabling Checkstyle/FindBugs
-Normally Checkstyle and FingBugs scans run as part of the build process.
+Normally Checkstyle and FindBugs scans run as part of the build process.
 However, this slows down the build significantly so if you need to be able to
 iterate quickly locally, you can turn either of them off by setting the
 appropriate properties:
